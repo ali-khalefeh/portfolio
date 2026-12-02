@@ -1369,13 +1369,6 @@
     });
   }
 
-  /* ---- hero parallax ---- */
-  var heroWrap = document.querySelector('.hero .wrap');
-  addEventListener('scroll', function () {
-    var y = scrollY;
-    if (y < innerHeight * 1.2) heroWrap.style.transform = 'translateY(' + y * .25 + 'px)';
-  }, { passive: true });
-
   /* ---- progress bar fallback ---- */
   if (!CSS.supports('animation-timeline: scroll()')) {
     var bar = document.getElementById('progress');
